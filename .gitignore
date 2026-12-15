@@ -110,3 +110,18 @@ requests/
 # Old and unused code, kept locally only
 code/unused/
 code/old_rmds/
+
+# LLM responses: exceptions to *.RData above, needed to reproduce the LLM analyses (see code/output/README_LLM_data.md)
+!code/output/llm_exp3_fixed_prompt.*.RData
+!code/output/llm_test.all_exps.claude-sonnet-4-5-20250929.RData
+!code/output/llm_test.all_exps.deepseek-chat.RData
+!code/output/llm_test.all_exps.gemini-2.5-flash.RData
+!code/output/llm_test.all_exps.gpt-4.1-mini.RData
+!code/output/llm_test.all_exps.gpt-4o-mini.RData
+!code/output/llm_test.all_exps.gpt-5-mini.RData
+!code/output/llm_test.all_exps.gpt-5-mini-reasoning-minimal.RData
+!code/output/llm_test.all_exps.gpt-5-mini-reasoning-medium.RData
+!code/output/llm_test.all_exps.gpt-5-mini-reasoning-high.RData
+!code/output/llm_test.all_exps.local_models.RData
+!code/output/llm_test.all_exps.mistral-medium-latest.RData
+!code/output/llm_test.all_exps.qwen-plus.RData
