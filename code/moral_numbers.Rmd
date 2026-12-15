@@ -3243,7 +3243,7 @@ dat.moral.numbers.model.comp.exp1 %>%
     
     knitr::kable(
         #' latex',
-        caption = "Model comparisons for Experiment 1. \\textit{Predictor}: the fixed effect in the single-predictor base model. \\textit{AICc}: Akaike Information Criterion with small-sample correction; lower values indicate better fit. $\\rho_{ZA}$: \\cite{Zheng2000} correlation between fitted and observed values; higher values indicate better fit. $\\Delta$AICc: reduction in AICc when the second predictor is added, computed as AICc(single-predictor model) $-$ AICc(two-predictor model); positive values indicate that adding the predictor improves fit, negative values indicate worse fit. $p$: $p$-value from a likelihood-ratio test comparing the base model to the two-predictor model. Column group headers (\\textit{Harm}, \\textit{Utility}, \\textit{Ratio}) indicate which predictor is added. For example, the first row compares a model with Ratio as the sole fixed effect to two-predictor models that also include Harm or Utility.",
+        caption = "Model comparisons for Experiment 1. \\textit{Predictor}: the fixed effect in the single-predictor base model. \\textit{AICc}: Akaike Information Criterion with small-sample correction; lower values indicate better fit. $\\rho_{ZA}$: \\cite{Zheng2000} correlation between fitted and observed values; higher values indicate better fit. $\\Delta$AICc: reduction in AICc when the second predictor is added, computed as AICc(single-predictor model) $-$ AICc(two-predictor model); positive values indicate that adding the predictor improves fit, negative values indicate worse fit. $\\chi^2(1)$ and $p$: test statistic (with one degree of freedom) and $p$-value from a likelihood-ratio test comparing the base model to the two-predictor model. Column group headers (\\textit{Harm}, \\textit{Utility}, \\textit{Ratio}) indicate which predictor is added. For example, the first row compares a model with Ratio as the sole fixed effect to two-predictor models that also include Harm or Utility.",
         booktabs = TRUE,
         escape = FALSE,
         col.names =
@@ -3264,7 +3264,7 @@ dat.moral.numbers.model.comp.exp1 %>%
         ),
         bold = TRUE
     ) %>%
-    kableExtra::add_header_above(c(" " = 3, "Change in model fit due to addition of" = 6),
+    kableExtra::add_header_above(c(" " = 3, "Change in model fit due to addition of" = 9),
                                  bold = TRUE, escape = FALSE
     ) %>%
     kableExtra::kable_styling(latex_options = c("scale_down")) %>%

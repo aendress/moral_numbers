@@ -1262,20 +1262,20 @@ We compared the models using three metrics: (1) the Akaike Information Criterion
 
 \begin{table}
 \centering\centering
-\caption{\label{tab:exp1-model-comp-print-app}Model comparisons for Experiment 1. \textit{Predictor}: the fixed effect in the single-predictor base model. \textit{AICc}: Akaike Information Criterion with small-sample correction; lower values indicate better fit. $\rho_{ZA}$: \cite{Zheng2000} correlation between fitted and observed values; higher values indicate better fit. $\Delta$AICc: reduction in AICc when the second predictor is added, computed as AICc(single-predictor model) $-$ AICc(two-predictor model); positive values indicate that adding the predictor improves fit, negative values indicate worse fit. $p$: $p$-value from a likelihood-ratio test comparing the base model to the two-predictor model. Column group headers (\textit{Harm}, \textit{Utility}, \textit{Ratio}) indicate which predictor is added. For example, the first row compares a model with Ratio as the sole fixed effect to two-predictor models that also include Harm or Utility.}
+\caption{\label{tab:exp1-model-comp-print-app}Model comparisons for Experiment 1. \textit{Predictor}: the fixed effect in the single-predictor base model. \textit{AICc}: Akaike Information Criterion with small-sample correction; lower values indicate better fit. $\rho_{ZA}$: \cite{Zheng2000} correlation between fitted and observed values; higher values indicate better fit. $\Delta$AICc: reduction in AICc when the second predictor is added, computed as AICc(single-predictor model) $-$ AICc(two-predictor model); positive values indicate that adding the predictor improves fit, negative values indicate worse fit. $\chi^2(1)$ and $p$: test statistic (with one degree of freedom) and $p$-value from a likelihood-ratio test comparing the base model to the two-predictor model. Column group headers (\textit{Harm}, \textit{Utility}, \textit{Ratio}) indicate which predictor is added. For example, the first row compares a model with Ratio as the sole fixed effect to two-predictor models that also include Harm or Utility.}
 \centering
 \resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{
-\begin{tabular}[t]{lrrrlrlrl}
+\begin{tabular}[t]{lrrrrlrrlrrl}
 \toprule
-\multicolumn{3}{c}{\textbf{ }} & \multicolumn{6}{c}{\textbf{Change in model fit due to addition of}} \\
-\cmidrule(l{3pt}r{3pt}){4-9}
-\multicolumn{3}{c}{\textbf{ }} & \multicolumn{2}{c}{\textbf{Harm}} & \multicolumn{2}{c}{\textbf{Utility}} & \multicolumn{2}{c}{\textbf{Ratio}} \\
-\cmidrule(l{3pt}r{3pt}){4-5} \cmidrule(l{3pt}r{3pt}){6-7} \cmidrule(l{3pt}r{3pt}){8-9}
-Predictor & AICc & $\rho_{ZA}$ & $\Delta$AICc & $p$ & $\Delta$AICc & $p$ & $\Delta$AICc & $p$\\
+\multicolumn{3}{c}{\textbf{ }} & \multicolumn{9}{c}{\textbf{Change in model fit due to addition of}} \\
+\cmidrule(l{3pt}r{3pt}){4-12}
+\multicolumn{3}{c}{\textbf{ }} & \multicolumn{3}{c}{\textbf{Harm}} & \multicolumn{3}{c}{\textbf{Utility}} & \multicolumn{3}{c}{\textbf{Ratio}} \\
+\cmidrule(l{3pt}r{3pt}){4-6} \cmidrule(l{3pt}r{3pt}){7-9} \cmidrule(l{3pt}r{3pt}){10-12}
+Predictor & AICc & $\rho_{ZA}$ & $\Delta$AICc & $\chi^2(1)$ & $p$ & $\Delta$AICc & $\chi^2(1)$ & $p$ & $\Delta$AICc & $\chi^2(1)$ & $p$\\
 \midrule
-Ratio & 2820 & 0.717 & -1.33 & 0.410 & -1.64 & 0.546 &  & \\
-Utility & 3097 & 0.656 &  &  &  &  & 276 & <0.001\\
-Harm & 3143 & 0.646 &  &  &  &  & 322 & <0.001\\
+Ratio & 2820 & 0.717 & -1.33 & 0.679 & 0.410 & -1.64 & 0.365 & 0.546 &  &  & \\
+Utility & 3097 & 0.656 &  &  &  &  &  &  & 276 & 278 & <0.001\\
+Harm & 3143 & 0.646 &  &  &  &  &  &  & 322 & 324 & <0.001\\
 \bottomrule
 \end{tabular}}
 \end{table}

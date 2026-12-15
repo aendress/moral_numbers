@@ -68,6 +68,17 @@ generate_model_comp <- function(l_exps = ., rename_stuff_for_print = FALSE){
     dat_model_comp <- l_exps %>% 
         purrr::map(
             \(x) {
+                # Likelihood-ratio test of the added predictor
+                lr_test <- anova(x$mod.target,
+                                 x$mod.full) %>% 
+                    broom.mixed::tidy(.) %>% 
+                    dplyr::filter(term == "x$mod.full")
+                
+                # The printed column header is chi^2(1), so each comparison needs to add exactly one parameter
+                if(!isTRUE(lr_test$df == 1)){
+                    stop("The full model needs to have exactly one parameter more than the target model.")
+                }
+                
                 tibble::tibble(
                     # 1. Calculate goodness of fit for target (i.e., one fixed factor) models
                     
@@ -84,15 +95,12 @@ generate_model_comp <- function(l_exps = ., rename_stuff_for_print = FALSE){
                                                      x$mod.target) %>% 
                             dplyr::pull(AICc) %>% 
                             diff,
-                        p.value = anova(x$mod.target,
-                                        x$mod.full) %>% 
-                            broom.mixed::tidy(.) %>% 
-                            dplyr::filter(term == "x$mod.full") %>% 
-                            dplyr::pull(p.value)
+                        chi.squared = lr_test$statistic,
+                        p.value = lr_test$p.value
                     ) %>% 
                         tidyr::pivot_wider(
                             names_from = "added.predictor",
-                            values_from = c("reduction.AICc", "p.value"),
+                            values_from = c("reduction.AICc", "chi.squared", "p.value"),
                             names_vary = "slowest"
                         )
                 ) %>% 
@@ -130,6 +138,7 @@ generate_model_comp <- function(l_exps = ., rename_stuff_for_print = FALSE){
                         "n.net.saved" = "Utility",
                         "n.victims"   = "Harm",
                         "reduction."  = "$\\\\Delta$",
+                        "chi.squared" = "$\\\\chi^2(1)$",
                         "p.value"     = "$p$"
                     )
                 )
