@@ -182,6 +182,28 @@ Scenario files (XML) and number-condition files (CSV) for all experiments are co
 Files are named using the paper's experiment numbering (e.g., `exp1a_scenarios.xml`, `exp3b_number_conditions.csv`). See `materials/README.md` for a full description of file contents, naming conventions, and the original source locations within the repository.
 
 
+# How to run the analyses
+
+**Requirements.** R (tested with version 4.5.2 on macOS 27.2.1, Apple silicon), Java (needed by the R package `xlsx`), and a LaTeX installation with XeLaTeX and biber. The bootstraps need a lot of memory and several GB of disk space. The package versions are listed in `code/output/sessionInfo.txt`. An internet connection is needed, as two files with helper functions are loaded from http://endress.org/progs/.
+
+**Installation.** Download the repository and install the R package `librarian` (`install.packages("librarian")`). The main packages are then installed automatically when the analyses are first run; if R reports that another package is missing, install it with `install.packages()`.
+
+**Bibliography.** Download the bibliography from https://endress.org/publications/ansgar.bib, and replace the path `/Users/endress/ansgar.bib` at the top of `code/moral_numbers.Rmd` with the location of your copy.
+
+**First run.** The processed data and the results of the bootstraps and simulations are not included, and need to be calculated first. Open `moral_numbers.Rproj` in RStudio and set the following parameters to `TRUE` at the top of `code/moral_numbers.Rmd`:
+
+- `RELOAD_DATA`
+- `RECALCULATE_FITS_BOOTSTRAP`
+- `RECALCULATE_FORCED_W_BOOTSTRAP`
+- `RECALCULATE_RR_BOOTSTRAP`
+- `RECALCULATE_ASYMPTOTE_BOOTSTRAP`
+- `RECALCULATE_POWER_SIMULATIONS`
+- `SAVE_STUFF_FOR_LLM`
+
+Then knit the file. This reproduces the analyses, figures and tables as a PDF (`code/moral_numbers.pdf`). The bootstraps are slow: the first run can take a day, depending on the computer.
+
+**Later runs.** The results are saved in `code/output/`. Set the parameters back to `FALSE` to load them instead of recalculating them. Knitting then takes a few minutes.
+
 # Licence
 
 The code is licensed under the MIT License (see `LICENSE`). The data and materials, including the responses of the large language models, are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
