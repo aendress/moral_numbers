@@ -182,6 +182,10 @@ Scenario files (XML) and number-condition files (CSV) for all experiments are co
 Files are named using the paper's experiment numbering (e.g., `exp1a_scenarios.xml`, `exp3b_number_conditions.csv`). See `materials/README.md` for a full description of file contents, naming conventions, and the original source locations within the repository.
 
 
+# Licence
+
+The code is licensed under the MIT License (see `LICENSE`). The data and materials, including the responses of the large language models, are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 # Stuff to note somewhere else
 
 Given that we have long question names on qualtrics, we need to export the qsf files to extract the names
