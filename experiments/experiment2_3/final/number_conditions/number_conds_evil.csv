@@ -1,0 +1,13 @@
+n_victims,n_saved,n_total1,conditionPair,conditionType
+60,20,80,1,high_ratio_low_victims_high_net_victims
+90,60,150,1,low_ratio_high_victims_low_net_victims
+600,200,800,2,high_ratio_low_victims_high_net_victims
+900,600,1500,2,low_ratio_high_victims_low_net_victims
+40,10,50,3,high_ratio_low_victims_high_net_victims
+50,25,75,3,low_ratio_high_victims_low_net_victims
+400,100,500,4,high_ratio_low_victims_high_net_victims
+500,250,750,4,low_ratio_high_victims_low_net_victims
+100,20,120,5,high_ratio_low_victims_high_net_victims
+125,50,175,5,low_ratio_high_victims_low_net_victims
+1000,200,1200,6,high_ratio_low_victims_high_net_victims
+1250,500,1750,6,low_ratio_high_victims_low_net_victims

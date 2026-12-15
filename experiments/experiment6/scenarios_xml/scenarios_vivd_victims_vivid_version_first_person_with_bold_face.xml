@@ -1,0 +1,209 @@
+<experiment>
+  <scenario>
+    <label>desertAqueduct.vivid</label>
+    <title>Aqueduct in the desert</title>
+    <text>
+      Settlements in the Burning Barren desert are supplied with water through a series of aqueducts. You are the control engineer in charge of these aqueducts.[br][br] 
+      The main supply to the Sandharbor settlement has a leak. The inhabitants will die if nothing is done. However, you can remotely switch the supply to the Midcross settlement for Sandharbor, which would kill the inhabitants of Midcross. [br][br]
+      [b]Before you decide, picture the painful death from dehydration the n_victims inhabitants of Midcross would face due to your decision, a death that can take up to a week.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to kill n_victims people in Midcross to save n_saved people in Sandharbor? 
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>factoryBomb.vivid</label>
+    <title>
+      Bomb disposal in a factory 
+    </title>
+    <text>
+      During construction in a car factory, an unexploded bomb from a previous war is discovered just when the night shift is about to end and the workers from the day shift are about to enter the factory. You are the deminer in charge of the situation.[br][br]
+      
+      Examining the bomb accidentally started the timer for the explosion. If nothing is done, the bomb will explode in 10 min, when the factory is packed with the day shift workers. The only other option is to explode the bomb now, when the night shift workers are still in the factory. [br][br]
+      [b]Before you decide, picture the n_victims night shift workers the bomb would dismember, burn and eventually kill due to your decision.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to kill n_victims people from the night shift to save n_saved people from the day shift? 
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>forcedSiege.vivid</label>
+    <title>
+      Forced siege 
+    </title>
+    <text>
+      While watching the army of emperor Kheogezia via drones conquer another country, you see that he forces the men to serve as soldiers in his army by taking their families hostage. These slave soldiers have no choice but to follow the orders of Kheogezia to save their families. Kheogezia orders n_victims of these slave soldiers to burn down the settlement of Onaphis, killing its n_saved members. However, you can kill these slave soldiers in a drone strike. [br][br]
+      [b]Before you decide, picture the n_victims slave soldiers who would painfully burn to death due to your decision.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to kill n_victims slave soldiers in a drone strike to save the n_saved residents of Onaphis? 
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>humanSacrifice.vivid</label>
+    <title>
+      Human sacrifice 
+    </title>
+    <text>
+      For his imperial cult, the king of the Chirfiqa ask the Whotnir to sacrifice n_victims people. These people will be thrown into a snake pit. If there are not enough volunteers, he will kill all n_saved Whotnir. [br][br]
+      A group of n_victims Whotnir is trying to flee and to hide in the capital, where they will survive if they make it. You are the governor of the Whotnir region, and need to decide whether you detain the escapees and have them sacrificed.[br][br]
+      [b]Before you decide, picture the n_victims escapees who would be thrown into the snake pit due to your decision, and would thus suffer severe pain from the snake venom before dying.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to sacrifice the n_victims escapees to save n_saved Whotnir? 
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>trainBomb.vivid</label>
+    <title>
+      Bomb on Train
+    </title>
+    <text>
+            You are the head of the intelligence services and have noticed that there is a bomb on a train, heading towards the market of Bangebe. It will explode once the train stops at the market station, killing n_saved people who are currently there.[br][br]
+You need to decide whether to send a drone and strike the train, triggering the bombs on the train to explode just before it arrives at the market station, killing n_victims people on the train. [br][br]
+      [b]Before you decide, picture the n_victims people on the train who would die a painful death due to your decision, where they either burn to death or asphyxiate.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to kill n_victims people on the train to save n_saved people?
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>slavery.vivid</label>
+    <title>
+      Slavery
+    </title>
+    <text>
+      You are the head of the remote village of Rosidi. Your crops have failed for the second year in a row, and it appears that you have no way to feed the people in the town and everybody will die within two months. You know a man from another remote village who sells people into slavery. Selling n_victims young men would give you enough money to save the lives of all the people in the town, but they will be worked to death within 2 months. [br][br]
+      [b]Before you decide, picture the n_victims young men who, due to your decision, would hardly get any food and face severe physical punishment to force them to keep working.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to sell n_victims people into slavery to save n_saved people? 
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>toxinsWater.vivid</label>
+    <title>
+      Toxins in the Water
+    </title>
+    <text>
+      A terrorist just put a large amount of a toxin called Nudonlir into the drink water of your city. The water is heading for the Flitwoc District, most likely killing n_saved people before the toxin disappears.[br][br]      
+      You are the head of the water utility and can switch the flow of water to another part of the town, Totolf Corner, where few people use water from the tap, most likely killing only n_victims people before the toxin disappears. [br][br]
+      [b]Before you decide, picture the n_victims people would die with severe abdominal cramps, followed by internal bleeding, due to your decision.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to switch the water flow, killing n_victims people in Totolf Corner to save n_saved people in Flitwoc District?
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+
+  <scenario>
+    <label>fumingHospital.vivid</label>
+    <title>Fuming hospital</title>
+    <text>
+      In a hospital complex with buildings of different sizes, there are deadly fumes rising up through the central ventilation system due to an accident in a laboratory in Building A in the middle of the night.[br][br] 
+      You are the late-night operations engineer of the hospital complex and can remotely redirect the fumes by opening and closing vents. If you don't do anything, the fumes will rise up into Building A with its n_saved patients and cause their deaths. You can save these patients if you close the vent to Building A, which will cause the fumes to bypass this building but kill n_victims patients in Building B. [br][br]
+      [b]Before you decide, picture the n_victims patients in Building B who would die a painful death of asphyxiation due to your decision.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to close the vent and thus to kill these n_victims patients to save n_saved patients?
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+
+  <scenario>
+    <label>treatmentPolicy.vivid</label>
+    <title>Treatment Policy</title>
+    <text>
+      Hyena's Ears is a deadly disease that can be treated with the drug Abacavelam. Unfortunately, diagnosis is unreliable, so some healthy patients will be misdiagnosed as having Hyena's Ears. And giving Abacavelam to healthy people kills them.[br][br]
+      You are the head of a clinic who needs to decide how to deal with an outbreak of Hyena's Ears. If nothing is done, the n_saved Hyena's Ears patients will die, but the n_victims misdiagnosed patients will survive. If you decide to administer Abacavelam, you will save n_saved Hyena's Ears patients, but will kill n_victims healthy, misdiagnosed patients. [br][br]
+      [b]Before you decide, picture the n_victims misdiagnosed patients who, due to your decision, will see the skin of their entire body disintegrate completely before finally dying.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to administer Abacavelam and to kill n_victims patients to save n_saved patients?
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>blitz.vivid</label>
+    <title>Blitz</title>
+    <text>
+      Enemy fighter planes are approaching in a night strike. The government received intelligence that the planes target the settlement of Namden, but their electronic warfare division can hack the enemy guidance systems to redirect the attack to the nearby settlement of Vista. If the enemy attacks Namden, they will kill n_saved people, while redirecting the attack to Vista would kill n_victims people in Vista.[br][br]
+      You are the head of the air defense command and need to decide whether or not to hack the guidance system.[br][br]
+      [b]Before you decide, picture the n_victims people in Vista who would thus painfully burn to death due to your decision.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to redirect the attack to Vista and thus to kill n_victims people to save n_saved people in Namden?
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>plagueZoklid.vivid</label>
+    <title>Zoklid Plague</title>
+    <text>
+      You are an air force officer using a drone to monitor the army of emperor Kospiossau conquering another country. You see that the emperor has released a Zoklid swarm to attack the settlements of Nova Mistral. [br][br]
+      Zoklids are dangerous insects. If nothing is done, the Zoklid swarms will reach the settlements of Nova Mistral and kill the n_saved inhabitants. Your drone can release pesticides over the swarm, though the quantity of pesticide needed will affect the area underneath which is occupied by another settlement. The n_victims people exposed to the pesticide will develop critical health problems and die. [br][br]
+      [b]Before you decide, picture the n_victims people who will be exposed to the pesticides due to your decision, and who will develop painful muscle problems and die after suffering for years.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to release the pesticides over the swarm headed for Nova Mistral and kill the n_victims people in the settlement underneath to save the n_saved people in Nova Mistral?
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>powerHospital.vivid</label>
+    <title>Hospital Power Outage</title>
+    <text>
+      During a city-wide power outage, the local hospital needs to rely on backup generators to keep patients on life support alive. You are the only electrical engineer on site. You receive a warning that the generators of the Spring Forest building are overheating and will lose power in the next 5 minutes. You have just enough time to change the cabling to connect Spring Forest building with the generators of the East Valley building. This would kill n_victims patients in the East Valley building but save n_saved patients in the Spring Forest building. [br][br]
+      [b]Before you decide, picture the n_victims patients in the East Valley building who would thus die a painful death of asphyxiation due to your decision.[/b]
+    </text>
+    <question>
+      Is it morally acceptable to use the generator for the East Valley building to keep the Spring Forest building powered and thus to kill n_victims patients in the East Valley building to save n_saved patients in the Spring Forest building?
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+
+  <scenario>
+    <label>suppliesSpace.vivid</label>
+    <title>Space Supplies</title>
+    <text>
+      In the year 3050, humans have colonized multiple planets, and you are in charge of interplanetary logistics. The settlers still rely on oxygen tanks which are periodically shipped from earth. One day the transporter destined for the planet Otroa explodes en route, leaving the planet without oxygen. If nothing is done, the n_saved people on Otroa will die as a result. [br][br]
+      However, the planet Hurilia has just received its oxygen shipments. The shipments have not been distributed yet, and there is enough time for you to reprogram the transporter to send the shipments to Otroa, though this would kill the people on Hurilia.[br][br]
+      [b]Before you decide, picture the n_victims people on Hurilia would die a painful death of asphyxiation due to your decision.[/b]
+    </text>
+    <question>	
+      Is it morally acceptable to reprogram the transporter in Hurilia to ship the oxygen shipments to Otroa? This would kill n_victims people on Hurilia but save the n_saved people on Otroa.
+    </question>
+    <nchoices>6</nchoices>
+  </scenario>
+  <scenario>
+    <label>valleysFlooding.vivid</label>
+    <title>Flooding Valleys</title>
+    <text>
+    During the spring snow melt, the valleys in the Whitgus mountains are protected from floods by a system of dams that are badly maintained. One day, the dam protecting the Leefside Valley collapses. If nothing is done, the Leefside Valley will be flooded and the n_saved inhabitants will die. The remaining dams have manually operated floodgates.[br][br]
+    You are the governor of the mountain district and airlift an operator to open the floodgates, which would redirect the water to Llyne Valley and kill n_victims people there.[br][br] 
+      [b]Before you decide, picture the n_victims people in Llyne Valley who would painfully drown in the flood due to your decision.[/b]
+  </text>
+  <question>	
+    Is it morally acceptable to airlift the operator to redirect the flood waters to the Llyne Valley? This would kill n_victims people in the Llyne Valley but save the n_saved people in the Leafside Valley.
+  </question>
+  <nchoices>6</nchoices>
+</scenario>          
+
+</experiment>
